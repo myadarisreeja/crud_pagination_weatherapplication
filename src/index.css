@@ -1,0 +1,127 @@
+/* ===== Global Styles ===== */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+/* ===== Page Container ===== */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Headings ===== */
+h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* ===== Buttons ===== */
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.btn-add {
+  background-color: #27ae60;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.btn-add:hover {
+  background-color: #219150;
+}
+
+.btn-edit {
+  background-color: #2980b9;
+  color: white;
+  margin-right: 6px;
+}
+
+.btn-edit:hover {
+  background-color: #21618c;
+}
+
+.btn-delete {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #c0392b;
+}
+
+/* ===== Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+thead {
+  background-color: #34495e;
+  color: white;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+  background-color: #f2f2f2;
+}
+
+/* ===== Forms ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2980b9;
+}
+
+/* ===== Form Button ===== */
+.form-btn {
+  background-color: #2980b9;
+  color: white;
+}
+
+.form-btn:hover {
+  background-color: #21618c;
+}
+
+/* ===== Error Page ===== */
+.error-page {
+  text-align: center;
+  margin-top: 80px;
+  font-size: 22px;
+  color: red;
+}

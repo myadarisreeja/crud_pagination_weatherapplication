@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🌈 Base App */
+.weather-app {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* 🌤 Backgrounds */
+.weather-app.clear {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+}
+
+.weather-app.cloudy {
+  background: linear-gradient(to right, #7f8c8d, #bdc3c7);
+}
+
+.weather-app.rain {
+  background: linear-gradient(to right, #2c3e50, #4b79a1);
+}
+
+/* 🔍 Search */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  z-index: 10;
+}
+
+.search-box input {
+  padding: 10px 15px;
+  width: 240px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px 18px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  background: white;
+  color: #0072ff;
+  font-weight: bold;
+}
+
+/* ☁️ Clouds */
+.cloud {
+  position: absolute;
+  background: white;
+  border-radius: 50px;
+  opacity: 0.6;
+  animation: moveClouds linear infinite;
+}
+
+.cloud::before,
+.cloud::after {
+  content: "";
+  position: absolute;
+  background: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.cloud::before {
+  top: -30px;
+  left: 20px;
+}
+
+.cloud::after {
+  top: -20px;
+  right: 20px;
+}
+
+.cloud1 {
+  width: 150px;
+  height: 45px;
+  top: 20%;
+  animation-duration: 40s;
+}
+
+.cloud2 {
+  width: 220px;
+  height: 55px;
+  top: 45%;
+  animation-duration: 60s;
+}
+
+.cloud3 {
+  width: 180px;
+  height: 50px;
+  top: 70%;
+  animation-duration: 50s;
+}
+
+@keyframes moveClouds {
+  from {
+    left: -300px;
+  }
+  to {
+    left: 100%;
+  }
+}
+
+/* 🌧 Rain */
+.rain {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+}
+
+.rain span {
+  position: absolute;
+  width: 2px;
+  height: 15px;
+  background: rgba(255, 255, 255, 0.6);
+  top: -20px;
+  animation: rainFall linear infinite;
+}
+
+.rain span:nth-child(n) {
+  left: calc(100% * var(--i));
+}
+
+@keyframes rainFall {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100vh);
+  }
+}
+
+/* 🌦 Weather Card */
+.weather-card {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  width: 300px;
+  z-index: 10;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.weather-card h1 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* ❌ Error */
+.error {
+  color: #ffe5e5;
+  margin-bottom: 10px;
+  z-index: 10;
+}

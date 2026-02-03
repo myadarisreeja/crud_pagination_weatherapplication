@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "sreeja",
+      "username": "sreeja123",
+      "email": "sreeja@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "mamatha",
+      "username": "mamatha15",
+      "email": "mamatha@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "sai",
+      "username": "sai34",
+      "email": "sai@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "sanju",
+      "username": "sanju56",
+      "email": "sanju@gmail.com"
+    },
+    {
+      "id": "5",
+      "name": "rahul",
+      "username": "rahul78",
+      "email": "rahul@gmail.com"
+    },
+    {
+      "id": "6",
+      "name": "vaish",
+      "username": "vaish90",
+      "email": "vaish@gmail.com"
+    },
+    {
+      "id": "7",
+      "name": "shiva",
+      "username": "shiva9",
+      "email": "shiva@gmail.com"
+    },
+    {
+      "id": "8",
+      "name": "ram",
+      "username": "ram776",
+      "email": "ram@gmail.com"
+    },
+    {
+      "id": "9",
+      "name": "sita",
+      "username": "sita456",
+      "email": "sita@gmail.com"
+    }
+  ]
+}
